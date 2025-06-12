@@ -1,3 +1,3 @@
-Built with ❤️ for the ML community from Meesho.
-Do connect our Discord for any help or clarifications.
-Leave us a star, an unsaid appreciation that motivates all of us!
+Built with ❤️ for the ML community by Meesho.
+Need help or have questions? [Join our Discord](https://discord.gg/XkT7XsV2AU) — we're here to support you.
+If you find this useful, ⭐️ the repo — your support means the world to us!
