@@ -1,4 +1,4 @@
-# # Welcome to the BharatMLStack wiki!
+## Documentation Index
 
 * [Home](https://github.com/Meesho/BharatMLStack/blob/main/README.md)
    * [Quick Start](https://github.com/Meesho/BharatMLStack/blob/main/quick-start/README.md)
