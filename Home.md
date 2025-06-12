@@ -18,7 +18,7 @@
       * [gRPC Feature Client](https://github.com/Meesho/BharatMLStack/blob/main/py-sdk/grpc_feature_client/README.md)
       * [Spark Feature Push Client](https://github.com/Meesho/BharatMLStack/blob/main/py-sdk/spark_feature_push_client/README.md)
 * [Contribution Guide](https://github.com/Meesho/BharatMLStack/blob/main/CONTRIBUTION.md)
-* [Versioning and ReleaseGuide](https://github.com/Meesho/BharatMLStack/blob/main/VERSION_AND_RELEASE.md)
+* [Versioning and Release Guide](https://github.com/Meesho/BharatMLStack/blob/main/VERSION_AND_RELEASE.md)
 * [Manual Release Guide](https://github.com/Meesho/BharatMLStack/blob/main/MANUAL-RELEASE-GUIDE.md)
 * [Code of Conduct](https://github.com/Meesho/BharatMLStack/blob/main/CODE_OF_CONDUCT.md)
 * [License](https://github.com/Meesho/BharatMLStack/blob/main/LICENSE.md)
