@@ -9,7 +9,7 @@
         *  [Cache Storage Data Blocks](https://github.com/Meesho/BharatMLStack/blob/main/online-feature-store/docs/csdb-design.md)
         *  [Deserialised Data Blocks](https://github.com/Meesho/BharatMLStack/blob/main/online-feature-store/docs/ddb-design.md) 
         *  [Decoupled Keyless Schema](https://github.com/Meesho/BharatMLStack/blob/main/online-feature-store/docs/schema.md) 
-      * [Feature Registry, Discovery, Usage](https://github.com/Meesho/BharatMLStack/blob/main/online-feature-store/docs/usage.md)
+      * [User Guide](https://github.com/Meesho/BharatMLStack/blob/main/online-feature-store/docs/usage.md)
    * [Horizon](https://github.com/Meesho/BharatMLStack/blob/main/horizon/README.md)
    * [TruffleBox UI](https://github.com/Meesho/BharatMLStack/blob/main/trufflebox-ui/README.md)
    * [GoLang SDK](https://github.com/Meesho/BharatMLStack/blob/main/go-sdk/README.md)
